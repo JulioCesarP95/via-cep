@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Consulta de CEPs</title><link rel="stylesheet" href="assets/css/style.css"><script src="assets/js/script.js" defer></script></head>
+<body><main>
+<header><span class="dsm">DSM<small>Desenvolvimento de Software Multiplataforma</small></span><span class="fatec">Fatec<small>Jacareí</small></span><span class="cps">CPS<small>Centro Paula Souza</small></span></header>
+<h1>Consulta de CEPs</h1>
+<form id="cep-form" novalidate><label for="cep">Digite o CEP</label><p id="ajuda">Use 8 dígitos, com ou sem hífen. Exemplo: 12328-070. Pressione Enter para consultar.</p><input id="cep" name="cep" type="text" inputmode="numeric" autocomplete="postal-code" aria-describedby="ajuda" placeholder="12328-070"></form>
+<p id="mensagem" role="status" aria-live="polite"></p>
+<section id="resultado" hidden aria-label="Endereço encontrado">
+<div class="campo"><strong>CEP</strong><span id="valor-cep"></span></div>
+<div class="campo"><strong>Logradouro</strong><span id="valor-logradouro"></span></div>
+<div class="campo"><strong>Bairro</strong><span id="valor-bairro"></span></div>
+<div class="campo"><strong>Cidade</strong><span id="valor-cidade"></span></div>
+<div class="campo"><strong>UF</strong><span id="valor-uf"></span></div>
+<div class="campo"><strong>Código do IBGE</strong><span id="valor-ibge"></span></div>
+</section></main></body></html>
